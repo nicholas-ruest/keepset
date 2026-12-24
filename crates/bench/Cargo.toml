@@ -1,0 +1,23 @@
+[package]
+name = "keepset-bench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = ""
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+keepset-compare = { path = "../compare", version = "0.1.0" }
+keepset-replay = { path = "../replay", version = "0.1.0" }
+keepset-restore = { path = "../restore", version = "0.1.0" }
+keepset-recipe = { path = "../recipe", version = "0.1.0" }
+keepset-sample = { path = "../sample", version = "0.1.0" }
+serde_json.workspace = true
+keepset-ledger = { path = "../ledger", version = "0.1.0" }
+keepset-retention = { path = "../retention", version = "0.1.0" }

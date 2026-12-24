@@ -1,0 +1,19 @@
+[package]
+name = "keepset-field"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Import normalized RuField P3 event batches for sensor-agent handoff rehearsal"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+keepset-identity = { path = "../identity", version = "0.1.0" }
+rufield-core = "=0.1.0"
+serde.workspace = true
+serde_json.workspace = true

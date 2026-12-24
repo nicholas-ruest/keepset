@@ -1,0 +1,660 @@
+{
+  "checked_local_date": "2026-12-23",
+  "source": "GitHub GraphQL official repository metadata",
+  "repositories": [
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "bc16fb4ba0084dc25b580d8a8e0a0acd0332b1f1"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-10-30T12:21:45Z",
+        "tagCommit": {
+          "oid": "a4e9e99f91099aed997e2d119adda51d82d435b8"
+        },
+        "tagName": "rel/release-0.23.0"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "apache/avro-rs",
+      "pushedAt": "2026-12-23T06:56:21Z",
+      "evaluation": "Selected as a substantive runtime integration for the replay and interchange workflow."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "013d682bc5b8b80208e27e461c747018d1f59aa3"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2019-02-12T03:10:35Z",
+        "tagCommit": {
+          "oid": "b1f5aed58287cb01795a099230faa7d2ac734740"
+        },
+        "tagName": "1.0.110"
+      },
+      "licenseInfo": {
+        "spdxId": "BSD-3-Clause"
+      },
+      "nameWithOwner": "dropbox/rust-brotli",
+      "pushedAt": "2026-12-16T03:37:21Z",
+      "evaluation": "Selected as a substantive runtime integration for the replay and interchange workflow."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "b72affffea969a161552c391c3c94067acf8d0a4"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-11-25T21:46:50Z",
+        "tagCommit": {
+          "oid": "6ad9091bae1e9e2d7007c3c77ee85a3386e688e2"
+        },
+        "tagName": "v0.8.66"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "google/zerocopy",
+      "pushedAt": "2026-12-21T09:45:18Z",
+      "evaluation": "Selected as a substantive runtime integration for the replay and interchange workflow."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "59ac08cc2a27abe3ffbf744b807864250cf3795d"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-22T22:35:47Z",
+        "tagCommit": {
+          "oid": "5f950e814dcd1773e0fe0d4383c32da13586cdcd"
+        },
+        "tagName": "v3.1.0"
+      },
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "microsoft/FLAML",
+      "pushedAt": "2026-12-24T01:08:59Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "709d288b14a928a6dadb41d08348a3f7962f855b"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-22T20:41:46Z",
+        "tagCommit": {
+          "oid": "709d288b14a928a6dadb41d08348a3f7962f855b"
+        },
+        "tagName": "v1.11.0"
+      },
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "microsoft/durabletask-java",
+      "pushedAt": "2026-12-22T20:41:45Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "2f0cef65f063c7062fa1395ecd1176af298a6f7a"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-22T20:00:11Z",
+        "tagCommit": {
+          "oid": "004ce2197b72d068fda8eafe94da3b10a32181fd"
+        },
+        "tagName": "v1.7.3"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "google/langextract",
+      "pushedAt": "2026-12-23T23:07:39Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "336b7f350acc61550cbad85779355df455d55fa8"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-22T17:17:37Z",
+        "tagCommit": {
+          "oid": "336b7f350acc61550cbad85779355df455d55fa8"
+        },
+        "tagName": "v1.1.4"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "IBM/mcp-context-forge",
+      "pushedAt": "2026-12-23T05:41:30Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "1c411c60db320799d5d7d705c94d3ac3956edc46"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-22T15:38:30Z",
+        "tagCommit": {
+          "oid": "1c411c60db320799d5d7d705c94d3ac3956edc46"
+        },
+        "tagName": "v3.19.0"
+      },
+      "licenseInfo": {
+        "spdxId": "BSD-3-Clause"
+      },
+      "nameWithOwner": "intel/PerfSpect",
+      "pushedAt": "2026-12-22T15:38:30Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "a817547846356af795ddfd796f4216f0d5d43ada"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-21T09:40:18Z",
+        "tagCommit": {
+          "oid": "6e4991679edac3532f8338731f5e9b933acc8e93"
+        },
+        "tagName": "v1.37.0"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "NVIDIA/NVSentinel",
+      "pushedAt": "2026-12-23T16:37:21Z",
+      "evaluation": "Excluded under organization or exact-project rotation."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "8aa769130c437f7b80609d24e900451afccee99c"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-22T17:05:37Z",
+        "tagCommit": {
+          "oid": "0467df4c067a7d71dcbd7915dca8727cda1e8b34"
+        },
+        "tagName": "v0.16.0"
+      },
+      "licenseInfo": {
+        "spdxId": "BSD-3-Clause"
+      },
+      "nameWithOwner": "cloudflare/origin-ca-issuer",
+      "pushedAt": "2026-12-23T19:00:18Z",
+      "evaluation": "Excluded under organization or exact-project rotation."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "7aa945e20a804a9462a28903fbe3b31882b79fa3"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-17T19:58:00Z",
+        "tagCommit": {
+          "oid": "450a4112bc7b862c2b39535b5ba77e2852c48bbc"
+        },
+        "tagName": "0.33.2"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "apple/pkl",
+      "pushedAt": "2026-12-21T20:16:19Z",
+      "evaluation": "Excluded under organization or exact-project rotation."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "0eece1ac88cc05b524632552654a9c007227f90b"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-12T03:50:06Z",
+        "tagCommit": {
+          "oid": "2dd7856f43061de02fae4f41470149fe108dd1b8"
+        },
+        "tagName": "v26.12.11"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "google/flatbuffers",
+      "pushedAt": "2026-12-15T19:02:09Z",
+      "evaluation": "Excluded under organization or exact-project rotation."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "5be320cc640cfd438166f6b72bdacc6e4346dd13"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-21T21:02:07Z",
+        "tagCommit": {
+          "oid": "84550db5569b36a30ca6b9cdb9418ed90b29b42a"
+        },
+        "tagName": "v72.1.1"
+      },
+      "licenseInfo": {
+        "spdxId": "MPL-2.0"
+      },
+      "nameWithOwner": "mozilla/glean",
+      "pushedAt": "2026-12-23T05:23:35Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "9943ea1f2693dc150750b9b90ab728544431091d"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-11-23T22:55:19Z",
+        "tagCommit": {
+          "oid": "916e8e70b33317d469a41ee837e47317807815c8"
+        },
+        "tagName": "v1.6.0"
+      },
+      "licenseInfo": {
+        "spdxId": "NOASSERTION"
+      },
+      "nameWithOwner": "meta/zstd",
+      "pushedAt": "2026-12-23T19:25:30Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "79dc2c0533685b893616c78160b5d9e40876e724"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-08-17T05:25:57Z",
+        "tagCommit": {
+          "oid": "4e71bbe0c078468e00fefbf94b39849389f346e5"
+        },
+        "tagName": "0.14.0"
+      },
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "openai/tiktoken",
+      "pushedAt": "2026-11-08T08:48:20Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "536bc4a6dec9901b005e36e42dde4014a57d52f2"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "apache/datafusion",
+      "pushedAt": "2026-12-24T01:57:12Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "843d2078830f7297882316efb1aae0fb7ae1481f"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-04-10T20:09:07Z",
+        "tagCommit": {
+          "oid": "fbf9464c8a31749c456b3c21f6f801f827101d66"
+        },
+        "tagName": "server/v0.15.2"
+      },
+      "licenseInfo": {
+        "spdxId": "NOASSERTION"
+      },
+      "nameWithOwner": "redis/agent-memory-server",
+      "pushedAt": "2026-11-17T20:18:05Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "48465cc6e5c244f885ea652a89c138d5e58abd3e"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "ruvnet/worldgraph",
+      "pushedAt": "2026-11-23T01:01:10Z",
+      "evaluation": "Screened against the ten-success cooldown and the executed workflow. Selected alternatives have more direct reach."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "d66d976c0ba8fa792fcf024c2a07b51480e4fbf1"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "ruvnet/ruGraph",
+      "pushedAt": "2026-10-16T15:46:54Z",
+      "evaluation": "Selected as a substantive runtime integration for the replay and interchange workflow."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "1cd66b01f5084e5f6df2ecb6a02f23c752731b3c"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "ruvnet/ruv-neural",
+      "pushedAt": "2026-11-11T16:04:35Z",
+      "evaluation": "Screened against the ten-success cooldown and the executed workflow. Selected alternatives have more direct reach."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "f88f939c7af964d41cc0ce2dbe4caaec96b5db1f"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-11-04T21:18:38Z",
+        "tagCommit": {
+          "oid": "d3b567f3460feab8f2de03f16c6b285dcbe457f6"
+        },
+        "tagName": "gpu-measurements-20261104"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "ruvnet/ruvllm",
+      "pushedAt": "2026-11-06T18:49:47Z",
+      "evaluation": "Screened against the ten-success cooldown and the executed workflow. Selected alternatives have more direct reach."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "82ffc267617c59b91d32f7fcfc77896988fd0012"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "ruvnet/rufield",
+      "pushedAt": "2026-11-10T17:51:33Z",
+      "evaluation": "Selected as a substantive runtime integration for the replay and interchange workflow."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "8220ab67aa86f3a185da68eb9ddd72793e00fe7f"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "ruvnet/rufield-sleep",
+      "pushedAt": "2026-11-18T14:00:35Z",
+      "evaluation": "Screened against the ten-success cooldown and the executed workflow. Selected alternatives have more direct reach."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "2d89264b817f002c5414495022e54b40b7b522fe"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "ruvnet/Polymath",
+      "pushedAt": "2026-10-22T21:45:04Z",
+      "evaluation": "Screened against the ten-success cooldown and the executed workflow. Selected alternatives have more direct reach."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "da9794bfb9f264862677a9240ee47fd66ab854c6"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "ruvnet/RuCelium",
+      "pushedAt": "2026-11-11T15:15:23Z",
+      "evaluation": "Screened against the ten-success cooldown and the executed workflow. Selected alternatives have more direct reach."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "ab588b32db00b536436139b1d8e5094cd7a6eb70"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "ruvnet/ruClip",
+      "pushedAt": "2026-11-25T09:33:53Z",
+      "evaluation": "Screened against the ten-success cooldown and the executed workflow. Selected alternatives have more direct reach."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "188d83d9ea507bdf66cd78f0bc7a147f30b720f7"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": null,
+      "licenseInfo": {
+        "spdxId": "MIT"
+      },
+      "nameWithOwner": "ruvnet/Synaptic-Mesh",
+      "pushedAt": "2026-11-11T15:54:33Z",
+      "evaluation": "Screened against the ten-success cooldown and the executed workflow. Selected alternatives have more direct reach."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "0e431a1a0c0e2a48c215b6ead69cfc43cd334d5d"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-23T21:00:18Z",
+        "tagCommit": {
+          "oid": "d574a6d7df2c4a7949cb55b9ea401a195e89725b"
+        },
+        "tagName": "v0.23.0"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "mozilla/sccache",
+      "pushedAt": "2026-12-23T22:46:17Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "7f2d38e37c41166bcff66e979808a189a21b46d8"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-14T16:10:03Z",
+        "tagCommit": {
+          "oid": "664cc417c9b575041c534a31c35c2d5749fe5e04"
+        },
+        "tagName": "v2026.12.14.00"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "meta/CacheLib",
+      "pushedAt": "2026-12-23T20:44:27Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "cd84c62e7d02d8d3991d55d69808ddcc50362af7"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-02-27T18:37:03Z",
+        "tagCommit": {
+          "oid": "fdac3d3c98f49cf3918fc13862bfb699afbb88a4"
+        },
+        "tagName": "v1.8.2"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "Netflix/atlas",
+      "pushedAt": "2026-12-23T01:18:55Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "023b8733d761f5c89d68936163a5a489da09e70b"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-21T11:15:47Z",
+        "tagCommit": {
+          "oid": "84014afb4e05a76bd530db0e6c8cc3d37116330c"
+        },
+        "tagName": "v0.1.40"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "uber/kraken",
+      "pushedAt": "2026-12-22T13:09:43Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "89f33179f4362995cc4a9d523e49493f52127b31"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-12-17T21:13:38Z",
+        "tagCommit": {
+          "oid": "715a8bf8d11b6ffac48be74167ea8caefa09e7a7"
+        },
+        "tagName": "v7.1.2"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "microsoft/TypeScript",
+      "pushedAt": "2026-12-23T17:47:57Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "cfd46d4510ed8896f263116f32928eede05b0a75"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2025-11-04T04:26:35Z",
+        "tagCommit": {
+          "oid": "8062ef5a5660d2fea395fd1288ec9c397396c168"
+        },
+        "tagName": "2.0.0"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "SalesforceAIResearch/uni2ts",
+      "pushedAt": "2026-06-02T18:53:33Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    },
+    {
+      "defaultBranchRef": {
+        "target": {
+          "oid": "3fa89e2a2c27f5042957506d8e0c1bfae3472c9f"
+        }
+      },
+      "isArchived": false,
+      "latestRelease": {
+        "publishedAt": "2026-11-26T16:44:17Z",
+        "tagCommit": {
+          "oid": "c873624894c1505a18691ce51602f385812c5617"
+        },
+        "tagName": "v1.21.0"
+      },
+      "licenseInfo": {
+        "spdxId": "Apache-2.0"
+      },
+      "nameWithOwner": "bloomberg/memray",
+      "pushedAt": "2026-12-23T22:00:34Z",
+      "evaluation": "Screened for a material runtime role. The selected codec and framing dependencies integrate more directly with required replay paths."
+    }
+  ]
+}

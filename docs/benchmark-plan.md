@@ -1,0 +1,9 @@
+# Preregistered evaluation · 23 December 2026
+
+The synthetic product example supplies the calibration split. Fix diversity at 60 before opening held-out outcomes. Neither ranker sees required keys or desired outcomes. Both use identical accepted traces, tag vectors, retained keys, top-k and deterministic key order. The strong reproducible retrieval baseline is cosine relevance over all matching resident cards. Count exact missing-key absence per task, not average overlap or text similarity.
+
+Primary retrieval threshold across 48 held-out authored-structure traces fixed from integer seeds 1000 through 1047: diverse recall must gain at least 20 percentage points of exact-check pass rate over cosine ranking. No more than one sixth of cases may regress. Report separately the difficult case where two highly similar cards are both required, alongside balanced single-fact, diversified, and all-unavailable cases. Require zero deterministic replay differences.
+
+Evaluate the 23 Dec capacity change separately. The historical pre-patch baseline evicts at capacity before any upsert, then restores sorted rows until capacity and refuses later rows. The corrected candidate must match an independent latest-version plus admission-order specification on at least 32 held-out exact-upsert, duplicate-hydration and real-growth cases, with zero losses unrelated to expiration and capacity. At least one family must distinguish the historical implementation. Also report reference agreement against guarded FIFO that deduplicates before capacity. The release change is bounded to this workload and source interpretation.
+
+Seeds are synthetic configurations with ranker-blind expected labels. This provides no estimate of live Ruflo adoption, LLM answer quality, language understanding, disk-engine equivalence, or performance in deployed workloads. Inspect variation and every regression class when reading aggregate rates.

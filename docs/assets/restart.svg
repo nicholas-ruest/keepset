@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="138" viewBox="0 0 620 138" role="img">
+<title>Deduplicate persisted versions before restart</title><desc>A stale B row fades while latest B and key A survive into the bounded checkpoint.</desc>
+<rect width="620" height="138" rx="12" fill="#f1f0e7"/><g fill="#183d30" font-family="system-ui" font-size="17"><text x="30" y="33">Checkpoint rows</text><text x="397" y="33">Restored cache</text></g>
+<g stroke="#80a088" stroke-width="1.5" fill="#d4ebd7"><rect x="30" y="57" width="72" height="48" rx="9"/><rect x="210" y="57" width="84" height="48" rx="9"/><rect x="397" y="57" width="72" height="48" rx="9"/><rect x="486" y="57" width="94" height="48" rx="9"/></g>
+<g><rect x="115" y="57" width="83" height="48" rx="9" fill="#f6e1ca" stroke="#af8768"/><text x="157" y="87" text-anchor="middle" font-family="system-ui" font-size="16" fill="#633524">B old</text><animate attributeName="opacity" values="1;0.2;0.2;1" dur="4s" repeatCount="indefinite"/></g>
+<path d="M316 82h62m-9-9 9 9-9 9" fill="none" stroke="#275d48" stroke-width="2"/>
+<g fill="#193c2e" font-family="system-ui" font-size="16" text-anchor="middle"><text x="66" y="87">A</text><text x="252" y="87">B new</text><text x="433" y="87">A</text><text x="533" y="87">B new</text></g>
+</svg>

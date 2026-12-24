@@ -1,0 +1,18 @@
+{
+  "css_lines": 65,
+  "documentation_lines": 854,
+  "generated_lines_present_at_count": 616,
+  "handwritten_functional_rust_share": 1.0,
+  "handwritten_runtime_javascript_lines": 0,
+  "html_lines": 71,
+  "javascript_tooling_lines": 8,
+  "py_lines": 97,
+  "rust_benchmark_lines": 222,
+  "rust_production_lines": 1551,
+  "rust_test_lines": 613,
+  "sh_lines": 65,
+  "typescript_presentation_and_config_lines": 309,
+  "typescript_test_lines": 351,
+  "vendor_support_lines": 70,
+  "vendored_rust_lines": 166
+}

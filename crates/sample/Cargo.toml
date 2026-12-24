@@ -1,0 +1,16 @@
+[package]
+name = "keepset-sample"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Authored support-agent trace used to teach the workflow"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+serde_json.workspace = true

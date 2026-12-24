@@ -1,0 +1,30 @@
+[package]
+name = "keepset-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Explicit browser boundary. Semantic operations are performed exclusively in Rust"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-app = { path = "../app", version = "0.1.0" }
+wasm-bindgen.workspace = true
+js-sys.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies.keepset-contract]
+path = "../contract"
+version = "0.1.0"
+
+[dependencies.serde_json]
+workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+getrandom4 = { package = "getrandom", version = "=0.4.4", features = ["wasm_js"] }

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="138" viewBox="0 0 620 138" role="img">
+<title>Update a resident card at capacity</title><desc>A key B write replaces B's content. Key A remains in the other memory slot.</desc>
+<rect width="620" height="138" rx="12" fill="#f1f0e7"/><g fill="#183d30" font-family="system-ui" font-size="17"><text x="30" y="33">Full cache</text><text x="377" y="33">After updating B</text></g>
+<g stroke="#80a088" stroke-width="1.5"><rect x="30" y="58" width="82" height="47" rx="9" fill="#d4ebd7"/><rect x="123" y="58" width="82" height="47" rx="9" fill="#f6e1ca"/><rect x="377" y="58" width="82" height="47" rx="9" fill="#d4ebd7"/><rect x="470" y="58" width="112" height="47" rx="9" fill="#f6e1ca"><animate attributeName="fill" values="#f6e1ca;#e9b888;#f6e1ca" dur="3s" repeatCount="indefinite"/></rect></g>
+<path d="M224 82h133m-10-9 10 9-10 9" fill="none" stroke="#275d48" stroke-width="2"/><circle cx="230" cy="82" r="5" fill="#a34b22"><animate attributeName="cx" values="230;350;350" keyTimes="0;0.65;1" dur="3s" repeatCount="indefinite"/></circle>
+<g fill="#193c2e" font-family="system-ui" font-size="16" text-anchor="middle"><text x="71" y="88">Key A</text><text x="164" y="88">Key B</text><text x="418" y="88">Key A</text><text x="526" y="88">B · updated</text></g>
+</svg>

@@ -1,0 +1,68 @@
+name: Validate and publish Keepset
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: keepset-pages
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.99.1
+        with:
+          targets: wasm32-unknown-unknown
+          components: rustfmt, clippy
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: sudo apt-get update && sudo apt-get install -y ripgrep libxml2-utils
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-audit@0.22.2,wasm-pack@0.15.1
+      - run: npm ci --prefix frontend --no-audit && cd frontend && npx playwright install --with-deps chromium
+      - name: Validate exact commit
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          ./scripts/validate.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: keepset-evidence-${{ github.sha }}
+          path: |
+            evidence
+            inventories
+            docs/assets
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: validate
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Deploy validated default branch
+        id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Confirm deployed revision
+        env:
+          DEMO_URL: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          curl --silent --show-error --fail --retry 8 --retry-all-errors "${DEMO_URL%/}/revision.json" |
+            jq -e --arg sha "$GITHUB_SHA" '.sha == $sha and .clean == true'

@@ -1,0 +1,15 @@
+[package]
+name = "keepset-identity"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Validate scoped identities at ingress without delimiter-based re-encoding"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }

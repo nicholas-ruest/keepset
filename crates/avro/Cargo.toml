@@ -1,0 +1,22 @@
+[package]
+name = "keepset-avro"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Typed Apache Avro single-object interchange for external trace producers"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+keepset-intake = { path = "../intake", version = "0.1.0" }
+apache-avro.workspace = true
+serde_json.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+keepset-sample = { path = "../sample", version = "0.1.0" }

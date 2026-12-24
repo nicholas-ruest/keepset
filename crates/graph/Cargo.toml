@@ -1,0 +1,18 @@
+[package]
+name = "keepset-graph"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Independently portable check evidence using RuGraph's compiled decision engine"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+ruvector-language = { version = "0.1.0", git = "https://github.com/ruvnet/ruGraph.git", rev = "d66d976c0ba8fa792fcf024c2a07b51480e4fbf1" }
+serde.workspace = true
+serde_json.workspace = true

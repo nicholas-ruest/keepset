@@ -1,0 +1,177 @@
+[
+  {
+    "id": "ADR-0001",
+    "file": "docs/adr/0001.md",
+    "title": "Replay in the browser",
+    "crate": "wasm",
+    "evidence": "Browser startup and load-failure journeys"
+  },
+  {
+    "id": "ADR-0002",
+    "file": "docs/adr/0002.md",
+    "title": "Versioned trace and strict structural ingress",
+    "crate": "intake",
+    "evidence": "rejects_excess_input_before_deserialization"
+  },
+  {
+    "id": "ADR-0003",
+    "file": "docs/adr/0003.md",
+    "title": "Key scope is structural",
+    "crate": "identity",
+    "evidence": "unicode_and_space_are_rejected_but_colon_is_safe_in_tuple"
+  },
+  {
+    "id": "ADR-0004",
+    "file": "docs/adr/0004.md",
+    "title": "Logical time and source order",
+    "crate": "clock",
+    "evidence": "allows_equal_ticks_but_rejects_regression"
+  },
+  {
+    "id": "ADR-0005",
+    "file": "docs/adr/0005.md",
+    "title": "Expiry is exclusive",
+    "crate": "expiry",
+    "evidence": "expires_at_tick_and_nonexpiring_entries_survive_last_tick"
+  },
+  {
+    "id": "ADR-0006",
+    "file": "docs/adr/0006.md",
+    "title": "Same-key upsert never grows the cache",
+    "crate": "retention",
+    "evidence": "updating_full_cache_preserves_neighbor_and_admission_order"
+  },
+  {
+    "id": "ADR-0007",
+    "file": "docs/adr/0007.md",
+    "title": "Latest checkpoint row wins",
+    "crate": "ledger",
+    "evidence": "durable_projection_uses_newest_revision_despite_row_order"
+  },
+  {
+    "id": "ADR-0008",
+    "file": "docs/adr/0008.md",
+    "title": "Explicit stale-row restart recipes",
+    "crate": "restore",
+    "evidence": "guarded reference mismatches in the held-out receipt"
+  },
+  {
+    "id": "ADR-0009",
+    "file": "docs/adr/0009.md",
+    "title": "Isolated strategy arms",
+    "crate": "compare",
+    "evidence": "frozen_split_meets_registered_thresholds"
+  },
+  {
+    "id": "ADR-0010",
+    "file": "docs/adr/0010.md",
+    "title": "Explicit cosine feature space",
+    "crate": "ranking",
+    "evidence": "ruview_refuses_an_incompatible_vector_space"
+  },
+  {
+    "id": "ADR-0011",
+    "file": "docs/adr/0011.md",
+    "title": "Greedy maximum marginal relevance",
+    "crate": "ranking",
+    "evidence": "diversity_preserves_first_hit_and_suppresses_redundant_neighbor"
+  },
+  {
+    "id": "ADR-0012",
+    "file": "docs/adr/0012.md",
+    "title": "Required facts stay outside ranking",
+    "crate": "coverage",
+    "evidence": "cover_requires_every_scoped_fact"
+  },
+  {
+    "id": "ADR-0013",
+    "file": "docs/adr/0013.md",
+    "title": "Attribute failure to the most recent transition",
+    "crate": "causes",
+    "evidence": "reinsert_replaces_old_capacity_explanation"
+  },
+  {
+    "id": "ADR-0014",
+    "file": "docs/adr/0014.md",
+    "title": "Bounded sweep without a monotonicity assumption",
+    "crate": "sweep",
+    "evidence": "no_monotonicity_assumption_and_no_vacuous_suggestion"
+  },
+  {
+    "id": "ADR-0015",
+    "file": "docs/adr/0015.md",
+    "title": "Persist inputs and revalidate on restore",
+    "crate": "snapshot",
+    "evidence": "detects_recipe_edit_and_round_trips_canonical_state"
+  },
+  {
+    "id": "ADR-0016",
+    "file": "docs/adr/0016.md",
+    "title": "Compressed replay packs with a bounded size",
+    "crate": "pack",
+    "evidence": "brotli_round_trip_and_expansion_rejection"
+  },
+  {
+    "id": "ADR-0017",
+    "file": "docs/adr/0017.md",
+    "title": "Typed Apache Avro interchange",
+    "crate": "avro",
+    "evidence": "avro_round_trip_and_schema_fingerprint_rejection"
+  },
+  {
+    "id": "ADR-0018",
+    "file": "docs/adr/0018.md",
+    "title": "Evidence graph receipt is derived",
+    "crate": "graph",
+    "evidence": "real_graph_emits_evidence_and_rejects_missing_capability"
+  },
+  {
+    "id": "ADR-0019",
+    "file": "docs/adr/0019.md",
+    "title": "RuField boundary discards raw and person-linked data",
+    "crate": "field",
+    "evidence": "integrates_real_tensor_validation_and_strips_raw_samples"
+  },
+  {
+    "id": "ADR-0020",
+    "file": "docs/adr/0020.md",
+    "title": "Expose Rust failure explicitly",
+    "crate": "wasm",
+    "evidence": "Production pending and deliberately failed WASM browser tests"
+  },
+  {
+    "id": "ADR-0021",
+    "file": "docs/adr/0021.md",
+    "title": "Reject narrowing and invalid drafts before promotion",
+    "crate": "wasm",
+    "evidence": "Invalid source and 65,541-slot browser journeys"
+  },
+  {
+    "id": "ADR-0022",
+    "file": "docs/adr/0022.md",
+    "title": "Scope example and acceptance claims",
+    "crate": "sample",
+    "evidence": "Frozen split produces class-balanced counts and reports regressions"
+  },
+  {
+    "id": "ADR-0023",
+    "file": "docs/adr/0023.md",
+    "title": "Keyboard-operable timeline",
+    "crate": "replay",
+    "evidence": "Browser Arrow/Home/End focus, no overflow and computed score contrast"
+  },
+  {
+    "id": "ADR-0024",
+    "file": "docs/adr/0024.md",
+    "title": "Freeze and verify dependency scope",
+    "crate": "ranking",
+    "evidence": "cargo audit --deny warnings and vendor reconstruction sha"
+  },
+  {
+    "id": "ADR-0025",
+    "file": "docs/adr/0025.md",
+    "title": "Publication tied to validated executable",
+    "crate": "wasm",
+    "evidence": "Validation workflow checks job SHA and deployed manifest"
+  }
+]

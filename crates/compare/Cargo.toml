@@ -1,0 +1,17 @@
+[package]
+name = "keepset-compare"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Compare isolated replay arms evaluated on the same immutable trace"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+keepset-replay = { path = "../replay", version = "0.1.0" }
+keepset-coverage = { path = "../coverage", version = "0.1.0" }

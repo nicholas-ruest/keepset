@@ -1,0 +1,16 @@
+[package]
+name = "keepset-sweep"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Evaluate neighboring capacity points with full replay and discard intermediate snapshots"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+keepset-compare = { path = "../compare", version = "0.1.0" }

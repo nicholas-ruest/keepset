@@ -1,0 +1,278 @@
+{
+  "calibration": "authored support handoff; diversity=60",
+  "class_counts_total_relevance_diverse": [
+    [
+      12,
+      0,
+      12
+    ],
+    [
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      6,
+      6
+    ],
+    [
+      12,
+      0,
+      0
+    ]
+  ],
+  "diverse_pass": 30,
+  "gain_percentage_points": 25.0,
+  "guarded_reference_mismatches": 0,
+  "held_out_retention_cases": 36,
+  "held_out_retrieval_cases": 48,
+  "legacy_reference_mismatches": 36,
+  "passed": true,
+  "regressions": 6,
+  "relevance_pass": 18,
+  "replay_differences": 0,
+  "retrieval_rows": [
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1000
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1001
+    },
+    {
+      "diverse": 0,
+      "relevance": 1,
+      "seed": 1002
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1003
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1004
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1005
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1006
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1007
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1008
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1009
+    },
+    {
+      "diverse": 0,
+      "relevance": 1,
+      "seed": 1010
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1011
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1012
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1013
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1014
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1015
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1016
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1017
+    },
+    {
+      "diverse": 0,
+      "relevance": 1,
+      "seed": 1018
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1019
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1020
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1021
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1022
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1023
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1024
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1025
+    },
+    {
+      "diverse": 0,
+      "relevance": 1,
+      "seed": 1026
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1027
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1028
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1029
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1030
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1031
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1032
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1033
+    },
+    {
+      "diverse": 0,
+      "relevance": 1,
+      "seed": 1034
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1035
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1036
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1037
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1038
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1039
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1040
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1041
+    },
+    {
+      "diverse": 0,
+      "relevance": 1,
+      "seed": 1042
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1043
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1044
+    },
+    {
+      "diverse": 1,
+      "relevance": 1,
+      "seed": 1045
+    },
+    {
+      "diverse": 1,
+      "relevance": 0,
+      "seed": 1046
+    },
+    {
+      "diverse": 0,
+      "relevance": 0,
+      "seed": 1047
+    }
+  ],
+  "unrelated_evictions_after_upsert": 0
+}

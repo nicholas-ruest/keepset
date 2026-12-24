@@ -1,0 +1,18 @@
+[package]
+name = "keepset-intake"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Bounded trace ingress. Invalid input never reaches replay"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+keepset-identity = { path = "../identity", version = "0.1.0" }
+keepset-clock = { path = "../clock", version = "0.1.0" }
+serde_json.workspace = true

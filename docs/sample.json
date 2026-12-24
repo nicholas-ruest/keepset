@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "id": "customer-handoff",
+  "title": "A support handoff after restart",
+  "origin": "synthetic",
+  "events": [
+    {
+      "kind": "put",
+      "at": 0,
+      "card": {
+        "key": {
+          "namespace": "handoff",
+          "name": "api-summary"
+        },
+        "body": "API returns HTTP 429 for one customer.",
+        "tags": [
+          "api",
+          "incident"
+        ],
+        "expires_at": null
+      }
+    },
+    {
+      "kind": "put",
+      "at": 1,
+      "card": {
+        "key": {
+          "namespace": "handoff",
+          "name": "api-ticket"
+        },
+        "body": "The API alert links to the same 429 ticket.",
+        "tags": [
+          "api",
+          "incident"
+        ],
+        "expires_at": null
+      }
+    },
+    {
+      "kind": "put",
+      "at": 2,
+      "card": {
+        "key": {
+          "namespace": "handoff",
+          "name": "rollback-note"
+        },
+        "body": "The rollback is reversible until the traffic cutover.",
+        "tags": [
+          "incident",
+          "rollback"
+        ],
+        "expires_at": null
+      }
+    },
+    {
+      "kind": "put",
+      "at": 3,
+      "card": {
+        "key": {
+          "namespace": "handoff",
+          "name": "temporary-window"
+        },
+        "body": "Temporary change window closes at tick 9.",
+        "tags": [
+          "schedule",
+          "window"
+        ],
+        "expires_at": 9
+      }
+    },
+    {
+      "kind": "put",
+      "at": 4,
+      "card": {
+        "key": {
+          "namespace": "handoff",
+          "name": "customer-contact"
+        },
+        "body": "Hand off to the customer’s named support lead.",
+        "tags": [
+          "contact",
+          "customer"
+        ],
+        "expires_at": null
+      }
+    },
+    {
+      "kind": "put",
+      "at": 5,
+      "card": {
+        "key": {
+          "namespace": "handoff",
+          "name": "api-ticket"
+        },
+        "body": "Updated API ticket narrows impact to one endpoint.",
+        "tags": [
+          "api",
+          "incident"
+        ],
+        "expires_at": null
+      }
+    },
+    {
+      "kind": "restart",
+      "at": 6,
+      "stale_puts": [
+        1
+      ]
+    },
+    {
+      "kind": "check",
+      "at": 7,
+      "probe": {
+        "id": "rollback",
+        "title": "Explain the rollback",
+        "query": [
+          "api",
+          "incident"
+        ],
+        "require": [
+          {
+            "namespace": "handoff",
+            "name": "api-summary"
+          },
+          {
+            "namespace": "handoff",
+            "name": "rollback-note"
+          }
+        ],
+        "top_k": 2
+      }
+    },
+    {
+      "kind": "check",
+      "at": 8,
+      "probe": {
+        "id": "handoff",
+        "title": "Find the customer owner",
+        "query": [
+          "contact",
+          "customer"
+        ],
+        "require": [
+          {
+            "namespace": "handoff",
+            "name": "customer-contact"
+          }
+        ],
+        "top_k": 1
+      }
+    },
+    {
+      "kind": "advance",
+      "at": 8
+    },
+    {
+      "kind": "check",
+      "at": 8,
+      "probe": {
+        "id": "window",
+        "title": "Recall the change window",
+        "query": [
+          "schedule",
+          "window"
+        ],
+        "require": [
+          {
+            "namespace": "handoff",
+            "name": "temporary-window"
+          }
+        ],
+        "top_k": 1
+      }
+    },
+    {
+      "kind": "advance",
+      "at": 9
+    }
+  ]
+}

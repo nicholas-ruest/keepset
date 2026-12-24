@@ -1,0 +1,17 @@
+[package]
+name = "keepset-retention"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Unique-key capacity aggregate. Live writes and hydration share the same upsert"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+keepset-expiry = { path = "../expiry", version = "0.1.0" }
+keepset-ledger = { path = "../ledger", version = "0.1.0" }

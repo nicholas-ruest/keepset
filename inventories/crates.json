@@ -1,0 +1,279 @@
+[
+  {
+    "name": "keepset-app",
+    "responsibility": "Transactional application fa\u00e7ade shared by native validation and the browser",
+    "source": "crates/app/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-intake",
+      "keepset-compare",
+      "keepset-recipe",
+      "keepset-snapshot",
+      "keepset-pack",
+      "keepset-avro",
+      "keepset-sample",
+      "keepset-graph",
+      "keepset-field",
+      "keepset-replay",
+      "keepset-sweep"
+    ]
+  },
+  {
+    "name": "keepset-avro",
+    "responsibility": "Typed Apache Avro single-object interchange for external trace producers",
+    "source": "crates/avro/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-intake"
+    ]
+  },
+  {
+    "name": "keepset-bench",
+    "responsibility": "",
+    "source": "crates/bench/src/lib.rs",
+    "execution": "local gate benchmark",
+    "counted_production": false,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-compare",
+      "keepset-replay",
+      "keepset-restore",
+      "keepset-recipe",
+      "keepset-sample",
+      "keepset-ledger",
+      "keepset-retention"
+    ]
+  },
+  {
+    "name": "keepset-causes",
+    "responsibility": "Explain missing recall using the latest transition per scoped key",
+    "source": "crates/causes/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-clock",
+    "responsibility": "Trace time is monotonic and source order breaks ties",
+    "source": "crates/clock/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-compare",
+    "responsibility": "Compare isolated replay arms evaluated on the same immutable trace",
+    "source": "crates/compare/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-replay",
+      "keepset-coverage"
+    ]
+  },
+  {
+    "name": "keepset-contract",
+    "responsibility": "Versioned, serializable vocabulary shared by the replay and presentation boundaries",
+    "source": "crates/contract/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": false,
+    "local_dependencies": []
+  },
+  {
+    "name": "keepset-coverage",
+    "responsibility": "Evaluate explicit task evidence only after retrieval has finished",
+    "source": "crates/coverage/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-expiry",
+    "responsibility": "Exclusive expiration boundary for live replay and hydration",
+    "source": "crates/expiry/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-field",
+    "responsibility": "Import normalized RuField P3 event batches for sensor-agent handoff rehearsal",
+    "source": "crates/field/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-identity"
+    ]
+  },
+  {
+    "name": "keepset-graph",
+    "responsibility": "Independently portable check evidence using RuGraph's compiled decision engine",
+    "source": "crates/graph/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-identity",
+    "responsibility": "Validate scoped identities at ingress without delimiter-based re-encoding",
+    "source": "crates/identity/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-intake",
+    "responsibility": "Bounded trace ingress. Invalid input never reaches replay",
+    "source": "crates/intake/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-identity",
+      "keepset-clock"
+    ]
+  },
+  {
+    "name": "keepset-ledger",
+    "responsibility": "Durable projection used as the restart boundary. Explicitly stores only valid residents",
+    "source": "crates/ledger/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-pack",
+    "responsibility": "Interchange envelope. Checked wire layout and bounded Brotli before canonical replay",
+    "source": "crates/pack/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-snapshot"
+    ]
+  },
+  {
+    "name": "keepset-ranking",
+    "responsibility": "Deterministic tag relevance and maximum marginal relevance (MMR)",
+    "source": "crates/ranking/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-recipe",
+    "responsibility": "Propose the smallest evaluated capacity meeting every declared check",
+    "source": "crates/recipe/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": false,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-compare",
+      "keepset-sweep"
+    ]
+  },
+  {
+    "name": "keepset-replay",
+    "responsibility": "Replay one isolated arm and produce event-indexed, causal evidence",
+    "source": "crates/replay/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-ledger",
+      "keepset-retention",
+      "keepset-restore",
+      "keepset-ranking",
+      "keepset-coverage",
+      "keepset-causes"
+    ]
+  },
+  {
+    "name": "keepset-restore",
+    "responsibility": "Rehydrate a restart checkpoint through the live upsert transition",
+    "source": "crates/restore/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-retention",
+      "keepset-ledger"
+    ]
+  },
+  {
+    "name": "keepset-retention",
+    "responsibility": "Unique-key capacity aggregate. Live writes and hydration share the same upsert",
+    "source": "crates/retention/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-expiry",
+      "keepset-ledger"
+    ]
+  },
+  {
+    "name": "keepset-sample",
+    "responsibility": "Authored support-agent trace used to teach the workflow",
+    "source": "crates/sample/src/lib.rs",
+    "execution": "authored input fixture",
+    "counted_production": false,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-snapshot",
+    "responsibility": "Canonical persisted workflow input, with an integrity identifier for reproducibility",
+    "source": "crates/snapshot/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract"
+    ]
+  },
+  {
+    "name": "keepset-sweep",
+    "responsibility": "Evaluate neighboring capacity points with full replay and discard intermediate snapshots",
+    "source": "crates/sweep/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-contract",
+      "keepset-compare"
+    ]
+  },
+  {
+    "name": "keepset-wasm",
+    "responsibility": "Explicit browser boundary. Semantic operations are performed exclusively in Rust",
+    "source": "crates/wasm/src/lib.rs",
+    "execution": "browser runtime",
+    "counted_production": true,
+    "local_dependencies": [
+      "keepset-app",
+      "keepset-contract"
+    ]
+  }
+]

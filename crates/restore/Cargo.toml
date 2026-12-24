@@ -1,0 +1,17 @@
+[package]
+name = "keepset-restore"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Rehydrate a restart checkpoint through the live upsert transition"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }
+keepset-retention = { path = "../retention", version = "0.1.0" }
+keepset-ledger = { path = "../ledger", version = "0.1.0" }

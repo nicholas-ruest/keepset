@@ -1,0 +1,15 @@
+[package]
+name = "keepset-ledger"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Durable projection used as the restart boundary. Explicitly stores only valid residents"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+keepset-contract = { path = "../contract", version = "0.1.0" }

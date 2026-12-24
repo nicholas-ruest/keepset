@@ -1,0 +1,31 @@
+{
+  "type":"record","name":"Trace","namespace":"tools.keepset.v1",
+  "fields":[
+    {"name":"version","type":"int"},
+    {"name":"id","type":"string"},
+    {"name":"title","type":"string"},
+    {"name":"origin","type":"string"},
+    {"name":"events","type":{"type":"array","items":{
+      "type":"record","name":"Event","fields":[
+        {"name":"at","type":"long"},
+        {"name":"kind","type":"string"},
+        {"name":"card","type":["null",{"type":"record","name":"Card","fields":[
+          {"name":"key","type":{"type":"record","name":"Key","fields":[
+            {"name":"namespace","type":"string"},{"name":"name","type":"string"}
+          ]}},
+          {"name":"body","type":"string"},
+          {"name":"tags","type":{"type":"array","items":"string"}},
+          {"name":"expires_at","type":["null","long"],"default":null}
+        ]}],"default":null},
+        {"name":"key","type":["null","Key"],"default":null},
+        {"name":"probe","type":["null",{"type":"record","name":"Probe","fields":[
+          {"name":"id","type":"string"},{"name":"title","type":"string"},
+          {"name":"query","type":{"type":"array","items":"string"}},
+          {"name":"require","type":{"type":"array","items":"Key"}},
+          {"name":"top_k","type":"int"}
+        ]}],"default":null},
+        {"name":"stale_puts","type":{"type":"array","items":"int"},"default":[]}
+      ]
+    }}}
+  ]
+}

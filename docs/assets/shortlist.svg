@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="138" viewBox="0 0 620 138" role="img">
+<title>Shortlist diversity trades duplicate evidence for a complementary fact</title><desc>Both shortlists choose the API fact first. Relevance alone adds a duplicate, while diverse recall adds the rollback fact.</desc>
+<rect width="620" height="138" rx="12" fill="#f1f0e7"/><g fill="#183d30" font-family="system-ui" font-size="17"><text x="30" y="49">Relevance</text><text x="30" y="100">Diverse recall</text></g>
+<g stroke="#80a088" stroke-width="1.5"><rect x="194" y="23" width="159" height="38" rx="8" fill="#d4ebd7"/><rect x="371" y="23" width="198" height="38" rx="8" fill="#f6e1ca"/><rect x="194" y="74" width="159" height="38" rx="8" fill="#d4ebd7"/><rect x="371" y="74" width="198" height="38" rx="8" fill="#b1d9b6"><animate attributeName="fill" values="#d4ebd7;#86c29b;#d4ebd7" dur="3s" repeatCount="indefinite"/></rect></g>
+<g fill="#193c2e" font-family="system-ui" font-size="16" text-anchor="middle"><text x="272" y="48">API evidence</text><text x="466" y="48">Duplicate API evidence</text><text x="272" y="99">API evidence</text><text x="466" y="99">Rollback evidence</text></g>
+</svg>

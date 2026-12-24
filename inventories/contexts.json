@@ -1,0 +1,186 @@
+[
+  {
+    "name": "Admission",
+    "vocabulary": "Trace, event source index, declared origin",
+    "aggregate": "Trace admission transaction",
+    "invariants": "Unknown or unbounded inputs fail before promotion.",
+    "domain_events": "Trace admitted",
+    "port": "parse, validate",
+    "external_boundary": "JSON strict schema and WASM numeric boundary",
+    "crates": [
+      "intake",
+      "identity",
+      "clock",
+      "wasm"
+    ],
+    "adrs": [
+      "ADR-0002",
+      "ADR-0003",
+      "ADR-0004",
+      "ADR-0020",
+      "ADR-0021"
+    ],
+    "validation": "rejects_excess_input_before_deserialization"
+  },
+  {
+    "name": "Resident memory",
+    "vocabulary": "Scoped card, slot, age, admission ordinal, expiry, purge",
+    "aggregate": "Cache",
+    "invariants": "One version per key. Only true admission uses capacity. Expiry is exclusive.",
+    "domain_events": "Card written; fact expired, evicted or purged",
+    "port": "Cache upsert, expire, purge",
+    "external_boundary": "Tuple contract around producer key strings",
+    "crates": [
+      "retention",
+      "expiry"
+    ],
+    "adrs": [
+      "ADR-0005",
+      "ADR-0006"
+    ],
+    "validation": "updating_full_cache_preserves_neighbor_and_admission_order"
+  },
+  {
+    "name": "Checkpoint recovery",
+    "vocabulary": "Durable row, stale copy, admission ordinal",
+    "aggregate": "Sealed checkpoint projection",
+    "invariants": "Latest revision wins per key and preserve original admission order.",
+    "domain_events": "Checkpoint sealed; checkpoint restored",
+    "port": "Ledger::seal, restore",
+    "external_boundary": "Explicit mapping of prior producer writes into raw checkpoint rows",
+    "crates": [
+      "ledger",
+      "restore"
+    ],
+    "adrs": [
+      "ADR-0007",
+      "ADR-0008"
+    ],
+    "validation": "restore_discards_stale_duplicates_and_expired_latest_versions"
+  },
+  {
+    "name": "Recall retrieval",
+    "vocabulary": "Query, binary-tag vector, candidate, shortlist",
+    "aggregate": "Ranking invocation",
+    "invariants": "Deterministic first item, fixed top-k, scoped keys, no required-list signal.",
+    "domain_events": "Shortlist emitted",
+    "port": "rank, NearestNeighborStore boundary",
+    "external_boundary": "RuView vector normalization and dimension validation",
+    "crates": [
+      "ranking"
+    ],
+    "adrs": [
+      "ADR-0010",
+      "ADR-0011",
+      "ADR-0024"
+    ],
+    "validation": "diversity_preserves_first_hit_and_suppresses_redundant_neighbor"
+  },
+  {
+    "name": "Task evidence",
+    "vocabulary": "Requirement, evidence membership, loss reason",
+    "aggregate": "CheckResult",
+    "invariants": "All required exact keys must be returned. A new write invalidates prior loss reason.",
+    "domain_events": "Recall check passed; missing fact classified",
+    "port": "missing, Causes::explain, run",
+    "external_boundary": "Read-only projection from cache and ranker",
+    "crates": [
+      "coverage",
+      "causes",
+      "replay"
+    ],
+    "adrs": [
+      "ADR-0012",
+      "ADR-0013",
+      "ADR-0023"
+    ],
+    "validation": "restart_then_expiry_reports_precise_cause"
+  },
+  {
+    "name": "Recipe experiment",
+    "vocabulary": "Slot count, comparison, result delta, evaluated neighborhood",
+    "aggregate": "Recipe trial",
+    "invariants": "Both arms share the same trace and retain capacity semantics. No monotonicity assumption.",
+    "domain_events": "Recipe compared; capacity suggested",
+    "port": "compare, sweep, suggest",
+    "external_boundary": "Browser values enter through Rust recipe port",
+    "crates": [
+      "compare",
+      "sweep",
+      "recipe"
+    ],
+    "adrs": [
+      "ADR-0009",
+      "ADR-0014"
+    ],
+    "validation": "no_monotonicity_assumption_and_no_vacuous_suggestion"
+  },
+  {
+    "name": "Workspace recovery",
+    "vocabulary": "Accepted replay, portable pack, digest, schema version",
+    "aggregate": "Snapshot",
+    "invariants": "Round-trip exact inputs. Any corrupted or incompatible state rejects before replacement.",
+    "domain_events": "Replay accepted; archive opened",
+    "port": "seal, pack, restore, Accepted fa\u00e7ade",
+    "external_boundary": "Browser localStorage and versioned frame decode",
+    "crates": [
+      "snapshot",
+      "pack",
+      "app"
+    ],
+    "adrs": [
+      "ADR-0001",
+      "ADR-0015",
+      "ADR-0016"
+    ],
+    "validation": "exact_pack_and_saved_state_replay"
+  },
+  {
+    "name": "Producer interchange",
+    "vocabulary": "Single-object fingerprint, typed producer row",
+    "aggregate": "Typed Avro object",
+    "invariants": "An exact schema and event-specific union mapping are required.",
+    "domain_events": "Producer trace decoded",
+    "port": "encode, decode",
+    "external_boundary": "Apache Avro fixed schema and allocation cap",
+    "crates": [
+      "avro"
+    ],
+    "adrs": [
+      "ADR-0017"
+    ],
+    "validation": "avro_round_trip_and_schema_fingerprint_rejection"
+  },
+  {
+    "name": "Check publication",
+    "vocabulary": "Observation, graph decision, evidence receipt",
+    "aggregate": "Bounded graph invocation",
+    "invariants": "Only declared capability effects and selected check evidence are allowed.",
+    "domain_events": "RuGraph evidence receipt emitted",
+    "port": "verify, export_graph",
+    "external_boundary": "Graph input adapter removes product domain internals",
+    "crates": [
+      "graph"
+    ],
+    "adrs": [
+      "ADR-0018"
+    ],
+    "validation": "real_graph_emits_evidence_and_rejects_missing_capability"
+  },
+  {
+    "name": "Field handoff",
+    "vocabulary": "Anonymous aggregate, decoded tensor, capture tick",
+    "aggregate": "Field import batch",
+    "invariants": "One origin, P3 only, valid bounded shape, monotonic writes.",
+    "domain_events": "Field batch normalized",
+    "port": "import, FieldEvent::tensor::validate",
+    "external_boundary": "RuField normalization drops raw samples and device detail",
+    "crates": [
+      "field"
+    ],
+    "adrs": [
+      "ADR-0019"
+    ],
+    "validation": "integrates_real_tensor_validation_and_strips_raw_samples"
+  }
+]
