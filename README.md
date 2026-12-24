@@ -37,7 +37,7 @@ The engine applies a guarded capacity transition derived from [Ruflo's same-day 
 
 ## Build and verify
 
-Install the pinned Rust toolchain and WASM target in `rust-toolchain.toml`, Node 22, wasm-pack 0.15.1, cargo-audit 0.22.2, Python 3.11+, ripgrep, and xmllint. Set up the browser once, then run the same entry point used by CI.
+Install the pinned Rust toolchain and WASM target in `rust-toolchain.toml`, Node 22.13 or newer, wasm-pack 0.15.1, cargo-audit 0.22.2, Python 3.11+, ripgrep, and xmllint. Set up the browser once, then run the same entry point used by CI.
 
 ```sh
 npm ci --prefix frontend
